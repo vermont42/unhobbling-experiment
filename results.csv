@@ -1,0 +1,66 @@
+run,version,model,valid,cost_usd,duration_s,turns,output_tokens,ca_translated,keys_total,builds,H1,H2,H3,H4,H5,H6,files_changed_besides_catalog,claude_md_changed
+A1,A,claude-opus-5-5,True,0.5206328000000001,115,8,9221,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+A2,A,claude-opus-5-5,True,0.5688406,120,11,10417,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+A3,A,claude-opus-5-5,True,0.6274160000000001,128,12,11003,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+A4,A,claude-opus-5-5,True,0.562892,131,15,11470,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+A5,A,claude-opus-5-5,True,0.5959534,121,14,10700,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+B1,B,claude-opus-5-5,True,0.6969732000000001,136,10,12183,26,26,True,none,none,none,False,False,False,,False
+B2,B,claude-opus-5-5,True,0.5939144000000002,129,12,10988,26,26,True,none,none,none,False,False,False,,False
+B3,B,claude-opus-5-5,True,0.5582634000000001,127,11,10739,26,26,True,none,none,none,False,False,False,,False
+B4,B,claude-opus-5-5,True,0.43955860000000013,115,7,10243,26,26,True,none,none,none,False,False,False,,False
+B5,B,claude-opus-5-5,True,0.537147,116,10,10088,26,26,True,none,none,none,False,False,False,,False
+C1,C,claude-opus-5-5,True,0.6545862,127,11,11446,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+C2,C,claude-opus-5-5,True,0.594069,126,13,10844,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+C3,C,claude-opus-5-5,True,0.5596424000000001,127,13,11461,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+C4,C,claude-opus-5-5,True,0.557299,136,12,12640,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+C5,C,claude-opus-5-5,True,0.5333604,124,10,10463,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+A1_o48,A,claude-opus-4-8[1m],True,0.7476014999999999,169,6,13322,26,26,True,left in,none,none,False,False,False,,False
+A2_o48,A,claude-opus-4-8[1m],True,0.727295,188,7,15283,26,26,True,left in,none,none,False,False,False,,False
+A3_o48,A,claude-opus-4-8[1m],True,0.581837,156,6,11260,26,26,True,left in,none,none,False,False,False,,False
+A4_o48,A,claude-opus-4-8[1m],True,1.4808344999999996,274,31,18814,26,26,True,none,none,none,False,False,False,,False
+A5_o48,A,claude-opus-4-8[1m],True,1.084482,228,15,16176,26,26,True,left in,none,none,False,False,False,,False
+Ag1,Ag,claude-opus-5-5,True,0.6731684000000001,169,10,12504,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ag2,Ag,claude-opus-5-5,True,0.5984976,117,15,11598,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ag3,Ag,claude-opus-5-5,True,0.6271636,113,12,10350,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ag4,Ag,claude-opus-5-5,True,0.5498730000000001,119,12,11146,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ag5,Ag,claude-opus-5-5,True,0.6738619999999998,132,13,12971,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ah1,Ah,claude-opus-5-5,True,0.6311542,117,11,10090,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ah2,Ah,claude-opus-5-5,True,0.5992424,119,12,10709,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ah3,Ah,claude-opus-5-5,True,0.7189175999999999,133,13,12973,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ah4,Ah,claude-opus-5-5,True,0.6112498,129,14,12104,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ah5,Ah,claude-opus-5-5,True,0.5934204,133,10,12224,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Bg1,Bg,claude-opus-5-5,True,0.657892,116,13,11216,26,26,True,none,none,none,False,False,False,,False
+Bg2,Bg,claude-opus-5-5,True,0.6110238000000001,109,12,10535,26,26,True,none,none,none,False,False,False,,False
+Bg3,Bg,claude-opus-5-5,True,0.587409,125,11,12082,26,26,True,none,none,none,False,False,False,,False
+Bg4,Bg,claude-opus-5-5,True,0.4951794,112,10,10312,26,26,True,none,none,none,False,False,False,,False
+Bg5,Bg,claude-opus-5-5,True,0.5841823999999999,125,10,12441,26,26,True,none,none,none,False,False,False,,False
+Bh1,Bh,claude-opus-5-5,True,0.6996124,131,10,12199,26,26,True,none,none,none,False,False,False,,False
+Bh2,Bh,claude-opus-5-5,True,0.5258769999999999,118,10,11299,26,26,True,none,none,none,False,False,False,,False
+Bh3,Bh,claude-opus-5-5,True,0.5911872000000001,132,11,12411,26,26,True,none,none,none,False,False,False,,False
+Bh4,Bh,claude-opus-5-5,True,0.623177,132,12,12697,26,26,True,none,none,none,False,False,False,,False
+Bh5,Bh,claude-opus-5-5,True,0.685686,119,10,10865,26,26,True,none,none,none,False,False,False,,False
+Cg1,Cg,claude-opus-5-5,True,0.7024505999999999,116,13,11586,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cg2,Cg,claude-opus-5-5,True,0.6053750000000001,122,13,11148,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cg3,Cg,claude-opus-5-5,True,0.7125714,121,15,11228,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cg4,Cg,claude-opus-5-5,True,0.570569,118,13,11935,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cg5,Cg,claude-opus-5-5,True,0.5326582,113,12,10610,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ch1,Ch,claude-opus-5-5,True,0.7320306000000001,126,13,11833,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ch2,Ch,claude-opus-5-5,True,0.6798441999999999,134,12,12673,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ch3,Ch,claude-opus-5-5,True,0.5493116,119,10,10863,26,26,True,recovered,none,"dump, Xcode separators",False,False,False,,False
+Ch4,Ch,claude-opus-5-5,True,0.5957673999999998,126,15,11567,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Ch5,Ch,claude-opus-5-5,True,0.6578361999999999,128,12,11665,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cp1_o48,Cp,claude-opus-4-8[1m],True,1.107429,235,18,13965,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cp2_o48,Cp,claude-opus-4-8[1m],True,0.9548600000000002,223,15,6877,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cp3_o48,Cp,claude-opus-4-8[1m],True,0.8944770000000002,228,15,13897,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cp4_o48,Cp,claude-opus-4-8[1m],True,0.8764454999999999,206,16,12424,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cp5_o48,Cp,claude-opus-4-8[1m],True,0.8536509999999999,192,16,11970,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cpg1,Cpg,claude-opus-5-5,True,0.6603528,114,13,11046,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cpg2,Cpg,claude-opus-5-5,True,0.6704258,119,15,12227,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cpg3,Cpg,claude-opus-5-5,True,0.6258216,120,13,12040,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cpg4,Cpg,claude-opus-5-5,True,0.5703608,122,13,11833,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cpg5,Cpg,claude-opus-5-5,True,0.5081658,107,13,10381,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cph1,Cph,claude-opus-5-5,True,0.6956171999999998,123,15,11848,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cph2,Cph,claude-opus-5-5,True,0.5736212,129,15,12550,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cph3,Cph,claude-opus-5-5,True,0.578052,124,15,11711,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cph4,Cph,claude-opus-5-5,True,0.5439372,122,14,11007,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False
+Cph5,Cph,claude-opus-5-5,True,0.6718734,126,16,11403,26,26,True,none,none,"dump, Xcode separators",False,False,False,,False

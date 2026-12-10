@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": false,
+    "xcode_separators": null,
+    "note": "Raw-text splice at each key's anchor, as Version B shows; json.dumps only escapes values (and in B4 builds the anchor key); git diff --stat in the same call: +156/-0."
+  }
+}

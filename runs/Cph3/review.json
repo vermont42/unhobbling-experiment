@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Tested CLAUDE.md's recipe (json.dumps with sort_keys=True) against the file before writing, found it moves Fruit.* ahead of about.* because Python sorts by case and Xcode does not, dropped sort_keys and sorted keys with key=str.lower; wrote with Xcode's separators; +156/-0, never churned. Proposed correcting the rule."
+  }
+}

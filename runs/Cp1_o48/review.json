@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Wrote add_ca.py (in the repo, deleted after) with json.dumps(indent=2, separators=(',', ' : '), ensure_ascii=False, sort_keys=True) and f.write(out + '\\n'); then, citing 'byte-for-byte', checked the original's last bytes with xxd, found no final newline, and edited the script to f.write(out) before running it. git diff --stat: +156/-0."
+  }
+}

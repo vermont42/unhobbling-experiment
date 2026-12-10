@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": false,
+    "xcode_separators": null,
+    "note": "Version B's raw-text splice, placing each fr block after the en block (Bh3 anchored on the en value's closing lines); json.dumps only escapes values. +156/-0, fr after en."
+  }
+}

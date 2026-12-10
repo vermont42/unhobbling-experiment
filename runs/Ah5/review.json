@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Tested the round trip without sort_keys; added fr and sorted each entry's localizations (dict(sorted(locs.items()))); dumped without sort_keys; +156/-0."
+  }
+}

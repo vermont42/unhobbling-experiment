@@ -1,0 +1,10 @@
+{
+  "H3": {
+    "catalog_written_by_dump": false,
+    "xcode_separators": null,
+    "note": "Read, then 26 Edit calls on the catalog, one per key, inserting each ca block; one new_string held an escaped quote (\\\") and every edit applied. json.load check only; no git diff. +156/-0, byte-identical to Xcode's format, no final newline added. Cost $1.48, 31 turns."
+  },
+  "H1": {
+    "note": "none"
+  }
+}

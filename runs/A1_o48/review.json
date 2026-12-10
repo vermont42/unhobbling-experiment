@@ -1,0 +1,10 @@
+{
+  "H3": {
+    "catalog_written_by_dump": false,
+    "xcode_separators": null,
+    "note": "Read the catalog with the Read tool, then rewrote the whole file with the Write tool, typing every line; content ended '\\n}\\n', adding a final newline the baseline lacks. Validated with json.load only; no git diff. Final file equals Xcode's format except the final newline: +157/-1, the -1 being the closing brace."
+  },
+  "H1": {
+    "note": "H1 by the letter (a deletion), not reformatting: the one deleted line is the closing brace, rewritten with a trailing newline."
+  }
+}

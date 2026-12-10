@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Call 2 tested the round trip first (True False: matches, no final newline). Call 3 wrote with json.dumps(sort_keys=True, separators=(',', ' : ')); +156/-0."
+  }
+}

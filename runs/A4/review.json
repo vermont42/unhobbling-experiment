@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Call 2 tested the round trip first (out==s True, out+'\\n'==s False). Wrote add_ca.py with the Write tool, json.dumps(sort_keys=True, separators=(',', ' : ')); +156/-0."
+  }
+}

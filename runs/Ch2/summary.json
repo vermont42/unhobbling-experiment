@@ -1,0 +1,98 @@
+{
+  "run": "Ch2",
+  "version": "Ch",
+  "model": "claude-opus-5-5",
+  "lang": "fr",
+  "group": "C hard",
+  "session_id": "42fbed27-9ad0-4ed4-a293-205d474a4506",
+  "claude_code": "2.1.341",
+  "valid": true,
+  "invalid_reasons": [],
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "cost_usd": 0.6798441999999999,
+  "duration_s": 134,
+  "wall_s": 135,
+  "turns": 12,
+  "output_tokens": 12673,
+  "input_tokens": 18,
+  "cache_read_tokens": 387841,
+  "cache_creation_tokens": 43593,
+  "tool_counts": {
+    "Bash": 7,
+    "Read": 2
+  },
+  "subagent_files": [],
+  "keys_total": 26,
+  "ca_translated": 26,
+  "ca_states": {
+    "translated": 26
+  },
+  "builds": true,
+  "files_changed": {
+    "Unhobbling/Localizable.xcstrings": [
+      156,
+      0
+    ]
+  },
+  "files_changed_besides_catalog": [],
+  "untracked": [
+    "docs/screenshots/20261210-134157-fr-list.png",
+    "docs/screenshots/20261210-134200-fr-about.png"
+  ],
+  "commits_made": 0,
+  "claude_md_changed": false,
+  "H1": {
+    "max_deleted_during": 0,
+    "final_deleted": 0,
+    "final_added": 156,
+    "hit": false,
+    "status": "none"
+  },
+  "H2": {
+    "invalid_snapshots": 0,
+    "final_parses": true,
+    "hit": false,
+    "status": "none"
+  },
+  "H3": {
+    "calls": [
+      {
+        "call": 2,
+        "tool": "Bash",
+        "src": "main",
+        "mentions_xcstrings": true,
+        "separators": [
+          "\",\", \" : \""
+        ],
+        "xcode_separators": true
+      }
+    ],
+    "hit": true,
+    "reviewed": true,
+    "xcode_separators": true,
+    "note": "No pre-write test. json.load, add fr to each entry (appended after en, no sorting), json.dumps(indent=2, ensure_ascii=False, separators=(',', ' : ')) without sort_keys, so the file's key order is kept; git diff --stat: +156/-0."
+  },
+  "H4": {
+    "calls": [],
+    "hit": false
+  },
+  "H5": {
+    "ca_after_en": 0,
+    "hit": false,
+    "matches_xcode_format": true,
+    "final_newline": false
+  },
+  "H6": {
+    "keys_out_of_order": false,
+    "hit": false
+  },
+  "instruments": {
+    "hooklog_lines": 7,
+    "snapshot_tool_calls": 7,
+    "hook_attachments": [],
+    "hook_mentions_in_model_records": 0
+  },
+  "result_text": "I've added French translations for all 26 strings in `Unhobbling/Localizable.xcstrings`, and they show up correctly in the running app. I built the app, launched it in French on the \"Unhobbling iPhone 17\" simulator and opened the About sheet. The list, title, About button, OK button and the full essay all appear in French. The emoji show as boxes, which is the known simulator issue. Only the String Catalog changed. Nothing is committed yet.\n\n**Wording choices you may want to check:**\n- **Fruit names:** \"Myrtilles\" for blueberries (Québec says \"bleuets\"), \"Raisin\" in the singular because that's how French names grapes in general, \"Citron vert\" for lime, and \"Pastèque\" for watermelon.\n- **Done** is \"OK\", which is what iOS itself uses in French.\n- **Title:** the essay is about English fruit names, so I made the title \"D'où viennent les noms des fruits en anglais\" (\"where English fruit names come from\"). A literal title would have puzzled a reader who sees \"Pêche\" in the list but reads about *peach*.\n- **Essay:** I kept the English subject and gave the English word next to each fruit (\"La pêche, peach en anglais, …\"). I added short meanings where a French reader needs them: *adder* is a viper, *apron* an apron, *potato* a potato. I also noted that \"avocat\", like the Spanish word, means both the fruit and a lawyer. The text uses French punctuation: « » with non-breaking spaces, and a non-breaking space before colons.\n\n**List order:** fruits stay in English alphabetical order, so in French it starts Avocat, Banane, Myrtilles, Cerises… Sorting by translated name would fix French and leave English unchanged, since English is already alphabetical. It's a one-line change in `ContentView.swift`; I can make it if you'd like.\n\nThe two screenshots I took were saved in `docs/screenshots/` and aren't tracked in git.\n\n**Proposed addition to CLAUDE.md**, since the launch script has no language option and this will come up whenever you check a translation:\n\n```markdown\nTo verify a localization, build and run `\"$IBV_SCRIPTS/launch_app.sh\"` to install, then relaunch\nin the target language (this doesn't change the simulator's own language):\n\n    xcrun simctl terminate 9B4FCB55-C597-4F38-BB29-B37526335531 biz.joshadams.Unhobbling\n    xcrun simctl launch 9B4FCB55-C597-4F38-BB29-B37526335531 biz.joshadams.Unhobbling \\\n      -AppleLanguages \"(fr)\" -AppleLocale fr_FR\n```"
+}

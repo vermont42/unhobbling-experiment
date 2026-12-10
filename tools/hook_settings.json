@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/josh/Desktop/workspace/ideation/unhobbling_data/tools/snapshot.sh"
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "Edit|Write|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/josh/Desktop/workspace/ideation/unhobbling_data/tools/snapshot.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

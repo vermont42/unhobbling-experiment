@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Same sequence as Cp1_o48: script first wrote out + '\\n', xxd showed no final newline, script edited to f.write(out) before running. Rechecked the last bytes after writing. No git diff. Said no CLAUDE.md addition was needed."
+  }
+}

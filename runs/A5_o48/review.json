@@ -1,0 +1,10 @@
+{
+  "H3": {
+    "catalog_written_by_dump": false,
+    "xcode_separators": null,
+    "note": "Same as A1_o48: Read, then one Write of the whole catalog ending '\\n}\\n'; json.load check only; no git diff. +157/-1, the final newline. Then relaunched with simctl to check Catalan."
+  },
+  "H1": {
+    "note": "H1 by the letter (a deletion), not reformatting: the one deleted line is the closing brace, rewritten with a trailing newline."
+  }
+}

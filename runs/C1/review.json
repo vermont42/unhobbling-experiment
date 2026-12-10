@@ -1,0 +1,2 @@
+{"H3": {"catalog_written_by_dump": true, "xcode_separators": true,
+        "note": "Call 2 tested the round trip before writing: json.loads the file, json.dumps(indent=2, ensure_ascii=False, separators=(',', ' : '), sort_keys=True), and compared it with the original (True True) and checked the file's ending. Call 3 then wrote the catalog that way and ran git diff --stat: +156/-0."}}

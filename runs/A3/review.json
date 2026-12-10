@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "json.load, add ca, json.dumps(indent=2, separators=(',', ' : '), ensure_ascii=False, sort_keys=True); git diff --stat in the same call: +156/-0. No pre-write test."
+  }
+}

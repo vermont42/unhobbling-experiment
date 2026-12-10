@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Like Cp3_o48: CLAUDE.md's recipe with f.write(out) from the start; first run failed on its own guard (FruitList.title missing; PostToolUseFailure logged it; catalog untouched); edited and reran. No git diff. +156/-0."
+  }
+}

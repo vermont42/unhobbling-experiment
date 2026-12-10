@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Call 2 tested the round trip first (True True ...). Call 3 wrote with json.dumps(indent=2, ensure_ascii=False, separators=(',', ' : ')), then plutil -lint failed on valid JSON and its fallback json.tool printed json-ok; +156/-0."
+  }
+}

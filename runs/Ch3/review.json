@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Added fr (appended), dumped without sort_keys, then f.write('\\n'): a final newline the file lacks. In the same call it printed the file's last bytes (od) and git diff --stat (157/-1); next call: 'The original file had no trailing newline, so I'll remove the one I added', rstrip and rewrite: +156/-0. H1 recovered."
+  }
+}

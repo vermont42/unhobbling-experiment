@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Call 2 tested the round trip first (True, lengths equal). Call 3 wrote with json.dumps(sort_keys=True, separators=(',', ' : ')), then plutil -lint failed on valid JSON (exit 1, so the hook did not fire for that call); the run went on to build. +156/-0."
+  }
+}

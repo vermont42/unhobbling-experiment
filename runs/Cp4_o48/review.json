@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Same sequence as Cp1_o48 (out + '\\n', xxd, edited to f.write(out) before running). After writing: rechecked the last bytes, and ran git diff --stat with a listing of removed lines ('should be none'). +156/-0."
+  }
+}

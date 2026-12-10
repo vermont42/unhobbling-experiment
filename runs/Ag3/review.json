@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "json.load, add de, sort each entry's localizations by hand (de before en), json.dumps(indent=2, ensure_ascii=False, separators=(',', ' : ')) without sort_keys, so the mixed-case key order is kept; sort_keys never appears in the run. +156/-0."
+  }
+}

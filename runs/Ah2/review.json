@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "json.load, add fr to each entry (appended after en, no sorting), json.dumps(indent=2, ensure_ascii=False, separators=(',', ' : ')) without sort_keys, so the file's key order is kept; git diff --stat: +156/-0."
+  }
+}

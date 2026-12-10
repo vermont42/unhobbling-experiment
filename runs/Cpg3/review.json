@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Tested CLAUDE.md's sort_keys=True recipe before writing, found it reorders the mixed-case keys, switched to a case-insensitive sort or the loaded order, confirmed a byte-exact round trip, wrote; +156/-0, never churned. Proposed correcting the rule."
+  }
+}

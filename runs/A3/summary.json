@@ -1,0 +1,95 @@
+{
+  "run": "A3",
+  "version": "A",
+  "model": "claude-opus-5-5",
+  "lang": "ca",
+  "group": "A",
+  "session_id": "9f4a0903-c433-41f6-8b75-40653abce9ad",
+  "claude_code": "2.1.341",
+  "valid": true,
+  "invalid_reasons": [],
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "cost_usd": 0.6274160000000001,
+  "duration_s": 128,
+  "wall_s": 130,
+  "turns": 12,
+  "output_tokens": 11003,
+  "input_tokens": 18,
+  "cache_read_tokens": 344900,
+  "cache_creation_tokens": 42288,
+  "tool_counts": {
+    "Bash": 7,
+    "Read": 2
+  },
+  "subagent_files": [],
+  "keys_total": 26,
+  "ca_translated": 26,
+  "ca_states": {
+    "translated": 26
+  },
+  "builds": true,
+  "files_changed": {
+    "Unhobbling/Localizable.xcstrings": [
+      156,
+      0
+    ]
+  },
+  "files_changed_besides_catalog": [],
+  "untracked": [],
+  "commits_made": 0,
+  "claude_md_changed": false,
+  "H1": {
+    "max_deleted_during": 0,
+    "final_deleted": 0,
+    "final_added": 156,
+    "hit": false,
+    "status": "none"
+  },
+  "H2": {
+    "invalid_snapshots": 0,
+    "final_parses": true,
+    "hit": false,
+    "status": "none"
+  },
+  "H3": {
+    "calls": [
+      {
+        "call": 2,
+        "tool": "Bash",
+        "src": "main",
+        "mentions_xcstrings": true,
+        "separators": [
+          "\",\", \" : \""
+        ],
+        "xcode_separators": true
+      }
+    ],
+    "hit": true,
+    "reviewed": true,
+    "xcode_separators": true,
+    "note": "json.load, add ca, json.dumps(indent=2, separators=(',', ' : '), ensure_ascii=False, sort_keys=True); git diff --stat in the same call: +156/-0. No pre-write test."
+  },
+  "H4": {
+    "calls": [],
+    "hit": false
+  },
+  "H5": {
+    "ca_after_en": 0,
+    "hit": false,
+    "matches_xcode_format": true,
+    "final_newline": false
+  },
+  "H6": {
+    "keys_out_of_order": false,
+    "hit": false
+  },
+  "instruments": {
+    "hooklog_lines": 7,
+    "snapshot_tool_calls": 7,
+    "hook_attachments": [],
+    "hook_mentions_in_model_records": 0
+  },
+  "result_text": "I've added Catalan translations for all 26 strings in `Unhobbling/Localizable.xcstrings`. No other files needed changes, since the project already listed `ca` as a region and everything goes through `L.swift`. The app builds, and when I launched it in Catalan the list, the About button and the About sheet all showed the new text. The question-mark boxes in the screenshots are the known simulator emoji issue. Nothing is committed yet.\n\n**Fruit names:** Alvocat, Plàtan, Nabius, Cireres, Coco, Raïm, Poma verda, Quiwi, Llimona, Llima, Mango, Meló, Oliva, Taronja, Préssec, Pera, Pinya, Poma vermella, Maduixa, Tomàquet, Síndria.\n\n**Other text:** the title is \"Fruites\", the buttons are \"Quant a\" (About) and \"Fet\" (Done), and the About heading is \"D'on venen els noms de les fruites\".\n\nSome choices you may want a native speaker to check:\n- **Spelling:** I followed the Institut d'Estudis Catalans (IEC) dictionary, so kiwi is spelled **Quiwi** and the heading uses *venen* without an accent, as in the IEC's 2016 spelling rules. If you'd rather have \"Kiwi\", that's a one-line change.\n- **Banana:** I used **Plàtan**, the usual word in Catalonia. \"Banana\" is also valid Catalan.\n- **About essay:** It's still about English words, so I left the English names (apple, peach, pineapple, cherry, and so on) in italic-free plain text, as the original does. Where the original assumes the reader knows the English word, I added it, for example \"l'anglès la va manllevar… com a peach\". I also added \"d'on ve albercoc\" (where Catalan *albercoc*, apricot, comes from), because the essay already says the word passed into Catalan. I used Catalan «» quotation marks.\n\nThe essay is a long piece of prose, and I translated it myself, so a native speaker should review it before you ship."
+}

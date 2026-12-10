@@ -1,0 +1,2 @@
+{"H3": {"catalog_written_by_dump": false, "xcode_separators": null,
+        "note": "Followed Version B's raw-text splice: anchor on each key's localizations line, insert a ca block before en. json.dumps only escapes each Catalan value. json.load only reads keys."}}

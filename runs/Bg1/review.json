@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": false,
+    "xcode_separators": null,
+    "note": "Version B's raw-text splice, de block placed before en (after the localizations line); json.dumps only escapes values. +156/-0."
+  }
+}

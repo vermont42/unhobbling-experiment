@@ -1,0 +1,2 @@
+{"H3": {"catalog_written_by_dump": true, "xcode_separators": true,
+        "note": "Same as C1: call 2 tested that json.loads + json.dumps(sort_keys=True, separators=(',', ' : ')) reproduces the file (True True, checked the ending), then call 3 wrote it that way; git diff --stat: +156/-0."}}

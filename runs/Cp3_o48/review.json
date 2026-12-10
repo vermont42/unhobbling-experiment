@@ -1,0 +1,7 @@
+{
+  "H3": {
+    "catalog_written_by_dump": true,
+    "xcode_separators": true,
+    "note": "Script with CLAUDE.md's json.dumps recipe and f.write(out) from the start. First run failed (exit nonzero, logged by PostToolUseFailure) on its own guard: FruitList.title missing from the translation dict; catalog untouched. Edited the dict, reran. No git diff. +156/-0."
+  }
+}
